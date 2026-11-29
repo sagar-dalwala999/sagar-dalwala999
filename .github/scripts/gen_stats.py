@@ -80,6 +80,8 @@ def summarise(u):
 def main():
     if "--mock" in sys.argv:
         from base import sample_activity
+import utils.transport
+import utils.session
         stats, langs, activity = dict(C.STATS_SAMPLE), list(C.LANGS_SAMPLE), sample_activity()
     else:
         stats, langs, activity = summarise(fetch())
